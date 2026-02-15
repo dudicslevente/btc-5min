@@ -1,0 +1,238 @@
+2026-02-12 21:53:50,647 [INFO] btc_bot: DRY RUN: single analysis cycle
+2026-02-12 21:53:52,883 [INFO] btc_bot: DRY RUN: single analysis cycle
+2026-02-12 21:53:53,829 [INFO] btc_bot:   BTC Price: $65,343.26 (4 sources)
+2026-02-12 21:53:53,829 [INFO] btc_bot:   Momentum: 1m=+0.111%  5m=+0.100%
+2026-02-12 21:53:53,830 [INFO] btc_bot:   RSI(14): 34.3
+2026-02-12 21:53:53,830 [INFO] btc_bot:   EMA signal: bearish
+2026-02-12 21:53:53,830 [INFO] btc_bot:   Direction: Up | Confidence: 0.52
+2026-02-12 21:53:53,831 [INFO] btc_bot:     - 5m momentum bullish (+0.100%)
+2026-02-12 21:53:53,831 [INFO] btc_bot:     - 1m momentum bullish (+0.111%)
+2026-02-12 21:53:53,831 [INFO] btc_bot:     - RSI slightly bearish (34)
+2026-02-12 21:53:53,831 [INFO] btc_bot:     - EMA5 < EMA20 (bearish trend)
+2026-02-12 21:53:53,832 [INFO] btc_bot:     - Source spread high (0.299%)
+2026-02-12 21:53:53,832 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 21:53:54,409 [INFO] btc_bot: Found 8 market(s)
+2026-02-12 21:53:54,410 [INFO] btc_bot:   [RESOLVED] Bitcoin Up or Down - February 12, 3:40PM-3:45PM ET | Prices: {'Up': 0.0, 'Down': 1.0}
+2026-02-12 21:53:54,410 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:45PM-3:50PM ET | Prices: {'Up': 0.065, 'Down': 0.935}
+2026-02-12 21:53:54,411 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:50PM-3:55PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:54,411 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:55PM-4:00PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:54,412 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:00PM-4:05PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:54,412 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:05PM-4:10PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:54,412 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:10PM-4:15PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:54,413 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:15PM-4:20PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:55,057 [INFO] btc_bot: DRY RUN: single analysis cycle
+2026-02-12 21:53:56,007 [INFO] btc_bot:   BTC Price: $65,342.36 (4 sources)
+2026-02-12 21:53:56,007 [INFO] btc_bot:   Momentum: 1m=+0.105%  5m=+0.095%
+2026-02-12 21:53:56,009 [INFO] btc_bot:   RSI(14): 34.0
+2026-02-12 21:53:56,009 [INFO] btc_bot:   EMA signal: bearish
+2026-02-12 21:53:56,010 [INFO] btc_bot:   Direction: Up | Confidence: 0.52
+2026-02-12 21:53:56,010 [INFO] btc_bot:     - 5m momentum bullish (+0.095%)
+2026-02-12 21:53:56,010 [INFO] btc_bot:     - 1m momentum bullish (+0.105%)
+2026-02-12 21:53:56,011 [INFO] btc_bot:     - RSI slightly bearish (34)
+2026-02-12 21:53:56,011 [INFO] btc_bot:     - EMA5 < EMA20 (bearish trend)
+2026-02-12 21:53:56,011 [INFO] btc_bot:     - Source spread high (0.293%)
+2026-02-12 21:53:56,011 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 21:53:56,527 [INFO] btc_bot: Found 8 market(s)
+2026-02-12 21:53:56,528 [INFO] btc_bot:   [RESOLVED] Bitcoin Up or Down - February 12, 3:40PM-3:45PM ET | Prices: {'Up': 0.0, 'Down': 1.0}
+2026-02-12 21:53:56,528 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:45PM-3:50PM ET | Prices: {'Up': 0.065, 'Down': 0.935}
+2026-02-12 21:53:56,529 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:50PM-3:55PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:56,529 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 3:55PM-4:00PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:56,529 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:00PM-4:05PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:56,530 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:05PM-4:10PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:56,530 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:10PM-4:15PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:53:56,531 [INFO] btc_bot:   [ACTIVE] Bitcoin Up or Down - February 12, 4:15PM-4:20PM ET | Prices: {'Up': 0.505, 'Down': 0.495}
+2026-02-12 21:57:11,975 [INFO] btc_bot: ============================================================
+2026-02-12 21:57:11,976 [INFO] btc_bot: BTC 5-Minute Up/Down Trading Bot Starting
+2026-02-12 21:57:11,976 [INFO] btc_bot:   Min confidence: 0.6
+2026-02-12 21:57:11,976 [INFO] btc_bot:   Bet amount: $0.1
+2026-02-12 21:57:11,977 [INFO] btc_bot:   Min odds: 1.3x  |  Max odds: 5.0x
+2026-02-12 21:57:11,977 [INFO] btc_bot:   Max spend: $10.0
+2026-02-12 21:57:11,977 [INFO] btc_bot: ============================================================
+2026-02-12 21:57:11,977 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:57:11,978 [INFO] btc_bot: Cycle 1 @ 2026-02-12 21:57:11
+2026-02-12 21:57:12,631 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:57:12,631 [INFO] btc_bot:   7 tradeable market(s)
+2026-02-12 21:57:13,763 [INFO] btc_bot:   BTC Price: $65,371.24 (4 sources)
+2026-02-12 21:57:13,764 [INFO] btc_bot:   Momentum: 1m=+0.008%  5m=+0.099%
+2026-02-12 21:57:13,764 [INFO] btc_bot:   RSI(14): 40.3
+2026-02-12 21:57:13,765 [INFO] btc_bot:   EMA signal: bearish
+2026-02-12 21:57:13,765 [INFO] btc_bot:   Direction: Up | Confidence: 0.41
+2026-02-12 21:57:13,765 [INFO] btc_bot:     - 5m momentum bullish (+0.099%)
+2026-02-12 21:57:13,765 [INFO] btc_bot:     - RSI slightly bearish (40)
+2026-02-12 21:57:13,765 [INFO] btc_bot:     - EMA5 < EMA20 (bearish trend)
+2026-02-12 21:57:13,766 [INFO] btc_bot:     - Source spread high (0.147%)
+2026-02-12 21:57:13,766 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 21:57:13,766 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,766 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,766 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,767 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,767 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,767 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,768 [INFO] btc_bot:   SKIP: confidence 0.41 < 0.6
+2026-02-12 21:57:13,768 [INFO] btc_bot: Portfolio: $100.00 (P/L: $+0.00) | W:0 L:0 O:0 | Win rate: 0%
+2026-02-12 21:57:13,769 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 21:57:43,770 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:57:43,770 [INFO] btc_bot: Cycle 2 @ 2026-02-12 21:57:43
+2026-02-12 21:57:44,176 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:57:44,176 [INFO] btc_bot:   7 tradeable market(s)
+2026-02-12 21:57:44,981 [INFO] btc_bot:   BTC Price: $65,393.64 (4 sources)
+2026-02-12 21:57:44,981 [INFO] btc_bot:   Momentum: 1m=+0.062%  5m=+0.153%
+2026-02-12 21:57:44,982 [INFO] btc_bot:   RSI(14): 43.1
+2026-02-12 21:57:44,982 [INFO] btc_bot:   EMA signal: bearish
+2026-02-12 21:57:44,982 [INFO] btc_bot:   Direction: Up | Confidence: 0.52
+2026-02-12 21:57:44,983 [INFO] btc_bot:     - 5m momentum bullish (+0.153%)
+2026-02-12 21:57:44,983 [INFO] btc_bot:     - 1m momentum bullish (+0.062%)
+2026-02-12 21:57:44,983 [INFO] btc_bot:     - RSI slightly bearish (43)
+2026-02-12 21:57:44,984 [INFO] btc_bot:     - EMA5 < EMA20 (bearish trend)
+2026-02-12 21:57:44,984 [INFO] btc_bot:     - Source spread high (0.155%)
+2026-02-12 21:57:44,984 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 21:57:44,984 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,984 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,985 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,985 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,985 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,985 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,986 [INFO] btc_bot:   SKIP: confidence 0.52 < 0.6
+2026-02-12 21:57:44,986 [INFO] btc_bot: Portfolio: $100.00 (P/L: $+0.00) | W:0 L:0 O:0 | Win rate: 0%
+2026-02-12 21:57:44,986 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 21:58:14,988 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:58:14,988 [INFO] btc_bot: Cycle 3 @ 2026-02-12 21:58:14
+2026-02-12 21:58:15,423 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:58:15,423 [INFO] btc_bot:   7 tradeable market(s)
+2026-02-12 21:58:16,194 [INFO] btc_bot:   BTC Price: $65,399.56 (4 sources)
+2026-02-12 21:58:16,195 [INFO] btc_bot:   Momentum: 1m=+0.005%  5m=+0.023%
+2026-02-12 21:58:16,195 [INFO] btc_bot:   RSI(14): 42.8
+2026-02-12 21:58:16,195 [INFO] btc_bot:   EMA signal: bearish
+2026-02-12 21:58:16,196 [INFO] btc_bot:   Direction: Down | Confidence: 0.63
+2026-02-12 21:58:16,196 [INFO] btc_bot:     - 5m momentum flat (0.023%)
+2026-02-12 21:58:16,196 [INFO] btc_bot:     - RSI slightly bearish (43)
+2026-02-12 21:58:16,197 [INFO] btc_bot:     - EMA5 < EMA20 (bearish trend)
+2026-02-12 21:58:16,197 [INFO] btc_bot:     - Source spread high (0.111%)
+2026-02-12 21:58:16,197 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 21:58:16,198 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 3:50PM-3:55PM ET'
+2026-02-12 21:58:16,198 [INFO] btc_bot:        Odds: 5.000x | Confidence: 0.63
+2026-02-12 21:58:16,198 [INFO] btc_bot:        EV: 3.145 | Potential win: $0.50
+2026-02-12 21:58:16,199 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,200 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,201 [INFO] trader: Trade placed: BTC-00001 - Down @ 5.0000
+2026-02-12 21:58:16,201 [INFO] btc_bot:        Trade ID: BTC-00001
+2026-02-12 21:58:16,202 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 3:55PM-4:00PM ET'
+2026-02-12 21:58:16,202 [INFO] btc_bot:        Odds: 1.980x | Confidence: 0.63
+2026-02-12 21:58:16,202 [INFO] btc_bot:        EV: 1.246 | Potential win: $0.20
+2026-02-12 21:58:16,202 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,204 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,205 [INFO] trader: Trade placed: BTC-00002 - Down @ 1.9802
+2026-02-12 21:58:16,205 [INFO] btc_bot:        Trade ID: BTC-00002
+2026-02-12 21:58:16,206 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 4:00PM-4:05PM ET'
+2026-02-12 21:58:16,206 [INFO] btc_bot:        Odds: 2.020x | Confidence: 0.63
+2026-02-12 21:58:16,206 [INFO] btc_bot:        EV: 1.271 | Potential win: $0.20
+2026-02-12 21:58:16,207 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,209 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,209 [INFO] trader: Trade placed: BTC-00003 - Down @ 2.0202
+2026-02-12 21:58:16,210 [INFO] btc_bot:        Trade ID: BTC-00003
+2026-02-12 21:58:16,210 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 4:05PM-4:10PM ET'
+2026-02-12 21:58:16,210 [INFO] btc_bot:        Odds: 2.020x | Confidence: 0.63
+2026-02-12 21:58:16,211 [INFO] btc_bot:        EV: 1.271 | Potential win: $0.20
+2026-02-12 21:58:16,211 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,213 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,214 [INFO] trader: Trade placed: BTC-00004 - Down @ 2.0202
+2026-02-12 21:58:16,214 [INFO] btc_bot:        Trade ID: BTC-00004
+2026-02-12 21:58:16,215 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 4:10PM-4:15PM ET'
+2026-02-12 21:58:16,215 [INFO] btc_bot:        Odds: 2.020x | Confidence: 0.63
+2026-02-12 21:58:16,215 [INFO] btc_bot:        EV: 1.271 | Potential win: $0.20
+2026-02-12 21:58:16,216 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,218 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,219 [INFO] trader: Trade placed: BTC-00005 - Down @ 2.0202
+2026-02-12 21:58:16,219 [INFO] btc_bot:        Trade ID: BTC-00005
+2026-02-12 21:58:16,220 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 4:15PM-4:20PM ET'
+2026-02-12 21:58:16,220 [INFO] btc_bot:        Odds: 2.020x | Confidence: 0.63
+2026-02-12 21:58:16,221 [INFO] btc_bot:        EV: 1.271 | Potential win: $0.20
+2026-02-12 21:58:16,221 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,247 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,247 [INFO] trader: Trade placed: BTC-00006 - Down @ 2.0202
+2026-02-12 21:58:16,247 [INFO] btc_bot:        Trade ID: BTC-00006
+2026-02-12 21:58:16,248 [INFO] btc_bot:   BET: Down on 'Bitcoin Up or Down - February 12, 4:20PM-4:25PM ET'
+2026-02-12 21:58:16,248 [INFO] btc_bot:        Odds: 2.020x | Confidence: 0.63
+2026-02-12 21:58:16,248 [INFO] btc_bot:        EV: 1.271 | Potential win: $0.20
+2026-02-12 21:58:16,249 [INFO] btc_bot:        BTC: $65399.56
+2026-02-12 21:58:16,252 [INFO] trader: CSV saved to trading_results.csv
+2026-02-12 21:58:16,252 [INFO] trader: Trade placed: BTC-00007 - Down @ 2.0202
+2026-02-12 21:58:16,252 [INFO] btc_bot:        Trade ID: BTC-00007
+2026-02-12 21:58:16,253 [INFO] btc_bot: Portfolio: $99.30 (P/L: $-0.70) | W:0 L:0 O:7 | Win rate: 0%
+2026-02-12 21:58:16,253 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 21:58:46,254 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:58:46,254 [INFO] btc_bot: Cycle 4 @ 2026-02-12 21:58:46
+2026-02-12 21:58:46,255 [INFO] btc_bot: Checking 7 open trade(s) for resolution...
+2026-02-12 21:58:47,386 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:58:47,387 [INFO] btc_bot:   0 tradeable market(s)
+2026-02-12 21:58:47,388 [INFO] btc_bot: Portfolio: $99.30 (P/L: $-0.70) | W:0 L:0 O:7 | Win rate: 0%
+2026-02-12 21:58:47,388 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 21:59:17,389 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:59:17,389 [INFO] btc_bot: Cycle 5 @ 2026-02-12 21:59:17
+2026-02-12 21:59:17,390 [INFO] btc_bot: Checking 7 open trade(s) for resolution...
+2026-02-12 21:59:18,667 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:59:18,668 [INFO] btc_bot:   0 tradeable market(s)
+2026-02-12 21:59:18,668 [INFO] btc_bot: Portfolio: $99.30 (P/L: $-0.70) | W:0 L:0 O:7 | Win rate: 0%
+2026-02-12 21:59:18,668 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 21:59:48,669 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 21:59:48,669 [INFO] btc_bot: Cycle 6 @ 2026-02-12 21:59:48
+2026-02-12 21:59:48,669 [INFO] btc_bot: Checking 7 open trade(s) for resolution...
+2026-02-12 21:59:49,804 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 21:59:49,804 [INFO] btc_bot:   0 tradeable market(s)
+2026-02-12 21:59:49,804 [INFO] btc_bot: Portfolio: $99.30 (P/L: $-0.70) | W:0 L:0 O:7 | Win rate: 0%
+2026-02-12 21:59:49,805 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 22:00:19,806 [INFO] btc_bot: 
+──────────────────────────────────────────────────
+2026-02-12 22:00:19,806 [INFO] btc_bot: Cycle 7 @ 2026-02-12 22:00:19
+2026-02-12 22:00:19,806 [INFO] btc_bot: Checking 7 open trade(s) for resolution...
+2026-02-12 22:00:20,880 [INFO] btc_bot: Found 8 BTC 5-min market(s)
+2026-02-12 22:00:20,880 [INFO] btc_bot:   1 tradeable market(s)
+2026-02-12 22:00:21,563 [INFO] btc_bot:   BTC Price: $65,398.70 (4 sources)
+2026-02-12 22:00:21,563 [INFO] btc_bot:   Momentum: 1m=+0.051%  5m=-0.011%
+2026-02-12 22:00:21,563 [INFO] btc_bot:   RSI(14): 48.7
+2026-02-12 22:00:21,563 [INFO] btc_bot:   EMA signal: neutral
+2026-02-12 22:00:21,564 [INFO] btc_bot:   Direction: Up | Confidence: 0.59
+2026-02-12 22:00:21,564 [INFO] btc_bot:     - 5m momentum flat (-0.011%)
+2026-02-12 22:00:21,564 [INFO] btc_bot:     - 1m momentum bullish (+0.050%)
+2026-02-12 22:00:21,564 [INFO] btc_bot:     - Source spread high (0.149%)
+2026-02-12 22:00:21,564 [INFO] btc_bot:     - All 4 price sources agree
+2026-02-12 22:00:21,565 [INFO] btc_bot:   SKIP: confidence 0.59 < 0.6
+2026-02-12 22:00:21,565 [INFO] btc_bot: Portfolio: $99.30 (P/L: $-0.70) | W:0 L:0 O:7 | Win rate: 0%
+2026-02-12 22:00:21,565 [INFO] btc_bot: Sleeping 30s until next cycle...
+2026-02-12 22:02:55,199 Loaded 7 trades from history
+2026-02-12 22:09:58,384 CSV saved to trading_results.csv
+2026-02-12 22:09:58,384 Trade placed: BTC-00001 - Up @ 4.1667
+2026-02-12 22:11:35,585 CSV saved to trading_results.csv
+2026-02-12 22:11:35,585 Trade placed: BTC-00002 - Up @ 1.9802
+2026-02-12 22:34:12,495 CSV saved to trading_results.csv
+2026-02-12 22:34:12,495 Trade placed: BTC-00001 - Up @ 1.9802
+2026-02-12 22:36:34,141 CSV saved to trading_results.csv
+2026-02-12 22:36:34,142 Trade placed: BTC-00002 - Up @ 1.9802
+2026-02-12 22:47:14,995 CSV saved to trading_results.csv
+2026-02-12 22:47:14,996 Trade placed: BTC-00001 - Down @ 2.0202
+2026-02-12 22:51:44,016 CSV saved to trading_results.csv
+2026-02-12 22:51:45,140 CSV saved to trading_results.csv
+2026-02-12 22:51:45,140 Trade placed: BTC-00002 - Up @ 1.9802
+2026-02-12 22:57:38,574 CSV saved to trading_results.csv
+2026-02-12 22:57:39,684 CSV saved to trading_results.csv
+2026-02-12 22:57:39,685 Trade placed: BTC-00003 - Down @ 2.0202
+2026-02-12 23:05:05,793 CSV saved to trading_results.csv
+2026-02-12 23:05:06,512 CSV saved to trading_results.csv
+2026-02-12 23:05:06,512 Trade placed: BTC-00004 - Up @ 1.9802
+2026-02-12 23:13:05,396 CSV saved to trading_results.csv
+2026-02-12 23:13:05,396 Trade placed: BTC-00005 - Down @ 2.0202
+2026-02-12 23:17:13,605 CSV saved to trading_results.csv
+2026-02-12 23:17:13,674 CSV saved to trading_results.csv
+2026-02-12 23:17:14,611 CSV saved to trading_results.csv
+2026-02-12 23:17:14,611 Trade placed: BTC-00006 - Down @ 2.0202
+2026-02-13 15:34:25,364 Loaded 6 trades from history
+2026-02-13 15:34:25,580 CSV saved to C:\Users\Ákos\Downloads\btc-polybot\trading_results.csv
+2026-02-13 15:45:06,805 CSV saved to C:\Users\Ákos\Downloads\btc-polybot\trading_results.csv
+2026-02-13 15:45:06,806 Trade placed: BTC-00007 - Up @ 2.0000
+2026-02-13 15:50:02,864 CSV saved to C:\Users\Ákos\Downloads\btc-polybot\trading_results.csv

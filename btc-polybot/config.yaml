@@ -1,0 +1,65 @@
+# BTC 5-Minute Up/Down Trading Bot v2.0
+# Edge-based strategy inspired by proven reference bot
+# Key principle: Only trade when there's a CLEAR edge, skip flat markets
+
+polymarket:
+  gamma_host: "https://gamma-api.polymarket.com"
+
+runtime:
+  log_level: "INFO"
+  log_file: "btc-bot.log"
+
+# Strategy settings
+strategy:
+  # ── Bias Detection ──
+  # Minimum BTC % change (3-min) to detect directional bias
+  # Below this = flat market = no trade
+  bias_threshold: 0.08     # 0.08% (~$80 on $100k BTC)
+  # Threshold for "strong" bias (higher fair probability)
+  strong_bias_threshold: 0.15  # 0.15% (~$150 on $100k BTC)
+  # How far back to measure price change (minutes)
+  lookback_minutes: 3
+
+  # ── Edge Requirements ──
+  # Minimum net edge to place a bet (after fees/slippage)
+  # edge = fair_probability - market_price - estimated_fees
+  min_edge: 0.02           # 2% minimum net edge
+  # Estimated fees + slippage (subtracted from gross edge)
+  est_fee_pct: 0.015       # 1.5%
+  # Maximum price to pay for a position (never overpay)
+  max_buy_price: 0.57      # 57 cents max (= minimum 1.75x payout)
+
+  # ── Confidence & Odds ──
+  min_confidence: 0.50
+  min_odds: 1.3
+  max_odds: 5.0
+
+  # ── Bet sizing (handled in code: 10% when >$10, $1 when ≤$10) ──
+  bet_amount: 0.10
+  max_spend: 200.0
+  lookahead_minutes: 15
+
+# Safety features (prevent catastrophic losses)
+safety:
+  # Stop trading if session losses exceed this % of starting balance
+  daily_loss_limit_pct: 0.20   # 20% max daily loss
+  # Pause after N consecutive losses
+  max_consecutive_losses: 5
+  # Cooldown duration after hitting consecutive loss limit (seconds)
+  loss_cooldown_seconds: 600   # 10 minutes
+
+# Price data sources for multi-source averaging
+price_sources:
+  - name: "binance"
+    url: "https://api.binance.com/api/v3"
+  - name: "coinbase"
+    url: "https://api.coinbase.com/v2"
+  - name: "coingecko"
+    url: "https://api.coingecko.com/api/v3"
+
+# Technical analysis settings (used for confirmation, not primary signal)
+technical:
+  rsi_period: 14
+  momentum_lookback: 5
+  ema_short: 5
+  ema_long: 20
