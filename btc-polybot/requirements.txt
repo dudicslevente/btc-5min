@@ -1,0 +1,20 @@
+# BTC 5-Minute Polymarket Trading Bot - Dependencies
+
+# HTTP requests for API calls
+requests>=2.28.0
+
+# YAML configuration file parsing
+PyYAML>=6.0
+
+# Retry logic for API calls
+tenacity>=8.0.0
+
+# ─── Live trading (only needed for --live mode) ──────────────
+# Polymarket CLOB client (order signing & placement)
+py-clob-client>=0.18.0
+
+# Load secrets from .env file
+python-dotenv>=1.0.0
+
+# On-chain balance queries (Polygon / USDC)
+web3>=6.0.0

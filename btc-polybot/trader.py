@@ -2,6 +2,7 @@
 import csv
 import json
 import logging
+from abc import ABC, abstractmethod
 from datetime import datetime
 from dataclasses import dataclass, asdict
 from pathlib import Path
@@ -33,7 +34,34 @@ class Trade:
         return asdict(self)
 
 
-class TradingSimulator:
+class TraderInterface(ABC):
+    """Abstract interface that both TradingSimulator and LiveTrader implement."""
+    balance: float  # Current balance in USDC (attribute or property)
+
+    @abstractmethod
+    def place_trade(self, market_id, market_question, outcome, amount, odds,
+                    btc_price=0.0, momentum=0.0, confidence=0.0,
+                    event_slug="") -> Optional[Trade]:
+        """Place a trade. Returns Trade object or None on failure."""
+        pass
+
+    @abstractmethod
+    def resolve_trade(self, trade_id: str, won: bool) -> Optional[Trade]:
+        """Resolve a trade. Returns updated Trade object."""
+        pass
+
+    @abstractmethod
+    def get_open_trades(self) -> List[Trade]:
+        """Get list of open (unresolved) trades."""
+        pass
+
+    @abstractmethod
+    def get_portfolio_stats(self) -> dict:
+        """Get portfolio statistics."""
+        pass
+
+
+class TradingSimulator(TraderInterface):
     """Simulates trading without actually hitting the Polymarket API"""
 
     def __init__(self, initial_balance: float = 100.0):

@@ -1,0 +1,17 @@
+# Secrets — NEVER commit
+.env
+
+# Trading state (contains balances, may vary per machine)
+trading_history*.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
